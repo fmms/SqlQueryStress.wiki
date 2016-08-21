@@ -6,7 +6,7 @@ SQLQueryStress is a simple, lightweight performance testing tool, designed to lo
 
 In order to get comfortable with the tool, let’s take a quick tour of its capabilities. Figure 1 is a screen shot of the main screen.
 
-![Figure 1: SQLQueryStress main screen](images/figure1.png)
+[[images/figure1.png|alt="Figure 1: SQLQueryStress main screen"]]
 
 Figure 1. SQLQueryStress main screen
 
@@ -29,11 +29,13 @@ For an example of where this might be used, consider the uspGetEmployeeManagers 
 
 To set this up, the query should be entered into the Query textbox with a variable in the place of any parameters that need to be substituted, as shown in Figure 2.
 
+[[images/figure2.png|alt="Figure 2. SQLQueryStress main screen with parameterized query"]]
 
 Figure 2. SQLQueryStress main screen with parameterized query
 
 Once the query is entered in the text box, click the Parameter Substitution button, which brings up the screen shown in Figure 3.
 
+[[images/figure3.png|alt="Figure 3. SQLQueryStress parameter substitution screen"]]
 
 Figure 3. SQLQueryStress parameter substitution screen
 
@@ -44,6 +46,7 @@ FROM AdventureWorks.HumanResources.Employee
 
 Once the parameter query is entered, the Get Columns button is used to set up the Parameter Mappings grid to allow the user to map the columns from the parameter query to the parameters defined in the main query. Each column in the parameter query can be mapped to one or more variables found in the main query. The completed mapping screen for this query is shown in Figure 4.
 
+[[images/figure4.png|alt="Figure 4. SQLQueryStress parameter substitution screen with mapping"]]
 
 Figure 4. SQLQueryStress parameter substitution screen with mapping
 
@@ -55,6 +58,8 @@ Modification of the Command Timeout option will make the tool report an exceptio
 Changing the Collect I/O Statistics and Collect Time Statistics options will make the tool not collect the server time (CPU and Actual) and Reads statistics. This will make the run somewhat lighter-weight from a resource utilization point of view. 
 Finally, the Force Client Retrieval of Data option forces the tool to loop over all data returned by the query, thereby ensuring that it is sent over the network by SQL Server. By not setting this option, there is a chance—especially with larger queries—that the majority of the data may stay buffered in SQL Server, thereby not creating a realistic amount of network stress.
 
+
+[[images/figure5.png|alt="Figure 5. SQLQueryStress test options configuration"]]
 
 Figure 5. SQLQueryStress test options configuration
 
