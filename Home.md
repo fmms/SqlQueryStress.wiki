@@ -6,7 +6,7 @@ SQLQueryStress is a simple, lightweight performance testing tool, designed to lo
 
 In order to get comfortable with the tool, let’s take a quick tour of its capabilities. Figure 1 is a screen shot of the main screen.
 
-![Figure 1: SQLQueryStress main screen](https://www.brentozar.com/wp-content/uploads/2015/05/sqlquerystress_2016.png)
+![Figure 1: SQLQueryStress main screen](images/figure1.png)
 
 Figure 1. SQLQueryStress main screen
 
